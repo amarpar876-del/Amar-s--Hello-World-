@@ -1,2 +1,4 @@
-# Amar-s--Hello-World-
-My first repository on Github
+# Hello World
+
+This is my first GitHub repository!  
+I'm learning how to use GitHub step by step.
